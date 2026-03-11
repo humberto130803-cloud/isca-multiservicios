@@ -1,0 +1,24 @@
+{
+  "google": {
+    "name": "Isca multiservicios",
+    "category": "Planchista",
+    "address": "Calle el Laurel, Panamá, Provincia de Panamá",
+    "phone": "6876-6932",
+    "website": "",
+    "hours": {
+      "miércoles": "Abierto las 24 horas"
+    },
+    "rating": "",
+    "review_count": "",
+    "reviews": [],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T03:12:17.140470"
+}
